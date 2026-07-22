@@ -1,0 +1,7 @@
+EMAIL = "23f3001847@ds.study.iitm.ac.in"
+
+AIPIPE_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6IjIzZjMwMDE4NDdAZHMuc3R1ZHkuaWl0bS5hYy5pbiIsImlhdCI6MTc4NDcwODg4MCwiaXNzIjoiaHR0cHM6Ly9haXBpcGUub3JnIiwiYXVkIjoiYWlwaXBlLWFwaSIsImV4cCI6MTc4NTMxMzY4MH0.IK-CvLE67zNtPLyXNFwwCDlIjNXJwFW1qMW8L7CpSXA"
+
+AIPIPE_BASE = "https://aipipe.org/openai/v1"
+
+TEXT_MODEL = "gpt-4o"
